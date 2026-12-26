@@ -27,8 +27,8 @@
 
 | Project | About | Type | Demo |
 |:--------|:----|:----|:----|
-| **[Calcupress](https://github.com/divyanshkatiyar/Calcupress)** | Material-You Expressive Mathematical Suite | PWA | **[Click](https://divyanshkatiyar.github.io/Calcupress/)** |
-| **[ERP APP](https://github.com/divyanshkatiyar/web-app-dev)** | AI Powered Material3 CRUD based ERP | Full Stack | **[Click](https://divyanshkatiyar.github.io/web-app-dev/)** |
+| **[Calcupress](https://github.com/divyanshkatiyar/Calcupress)** | Material-3 Engineering & Scientific Computing Workspace | PWA | **[Click](https://divyanshkatiyar.github.io/Calcupress/)** |
+| **[ERP APP](https://github.com/divyanshkatiyar/web-app-dev)** | AI Powered Material-You CRUD based ERP | Full Stack | **[Click](https://divyanshkatiyar.github.io/web-app-dev/)** |
 | **[VLSI DV](https://github.com/divyanshkatiyar/digital-logic-and-vlsi)** | Development workspace for Synthesizable RTL Design & Verification | Digital Design | Verilog |
 | **[EV-BMS](https://github.com/divyanshkatiyar/ev-battery-management-system)** | Real-time cyber-physical powertrain telemetry framework in C++ | Embedded / Firmware | - |
 
