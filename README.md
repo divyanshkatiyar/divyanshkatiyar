@@ -19,8 +19,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) 
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black) 
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 ---
 ### 📌 Featured Projects
@@ -30,7 +29,7 @@
 | **[Calcupress](https://github.com/divyanshkatiyar/Calcupress)** | Cutting-edge Engineering & Scientific Computing Workspace | PWA | **[Click](https://divyanshkatiyar.github.io/Calcupress/)** |
 | **[ERP APP](https://github.com/divyanshkatiyar/web-app-dev)** | AI-assisted CRUD based ERP System | Full-Stack | **[Click](https://divyanshkatiyar.github.io/web-app-dev/)** |
 | **[VLSI DV](https://github.com/divyanshkatiyar/digital-logic-and-vlsi)** | Development workspace for Synthesizable RTL Design & Verification | Digital Design | Verilog |
-| **[EV-BMS](https://github.com/divyanshkatiyar/ev-battery-management-system)** | Real-time cyber-physical powertrain telemetry framework in C++ | Embedded / Firmware | - |
+| **[Calcupress-AI](https://github.com/divyanshkatiyar/ev-battery-management-system)** | Real-time cyber-physical powertrain telemetry framework in C++ | Embedded / Firmware | - |
 
 > *All software projects are built with responsive **Material 3 (Material You)** design principles.*
 
