@@ -28,7 +28,7 @@
 |:--------|:----|:----|:----|
 | **[CalcuPress](https://github.com/divyanshkatiyar/Calcupress)** | Cutting-edge Engineering & Scientific Computing Workspace | PWA | **[Live Demo](https://divyanshkatiyar.github.io/Calcupress/)** |
 | **[ERP APP](https://github.com/divyanshkatiyar/web-app-dev)** | AI-assisted CRUD based ERP System | Full-Stack | **[Live Demo](https://divyanshkatiyar.github.io/web-app-dev/)** |
-| **[CalcuPreX-AI](https://github.com/divyanshkatiyar/CalcuPress-AI-evolution-archive)** | Local, offline-first, Gen-AI built from scratch in pure NumPy | Gen-AI | **[Click](https://divyanshkatiyar.github.io/CalcuPress-AI-evolution-archive/)** |
+| **[CP-AI](https://github.com/divyanshkatiyar/CalcuPress-AI-evolution-archive)** | Local, offline-first, Gen-AI built from scratch in pure NumPy | Gen-AI | **[Click](https://divyanshkatiyar.github.io/CalcuPress-AI-evolution-archive/)** |
 | **[VLSI DV](https://github.com/divyanshkatiyar/digital-logic-and-vlsi)** | Development workspace for Synthesizable RTL Design & Verification | Digital Design | Verilog |
 
 > *All software projects are built with responsive **Material 3 (Material You)** design principles.*
@@ -38,9 +38,9 @@
 | Domain | Technologies & Skills |
 | :--- | :--- |
 | **Software Development** | C++, Data Structures & Algorithms, MySQL, JavaScript, HTML, CSS |
-| **Machine Learning** | Python, Data Science, Artificial Intelligence, Deep Learning |
-| **Hardware** | Verilog HDL, RTL Design & Verification, VLSI |
-| **Embedded Systems** | Embedded C++, C, Operating Systems, Computer Networks |
+| **Machine Learning** | Python, Artificial Intelligence, Deep Learning |
+| **Hardware** | Verilog HDL, RTL Design & Verification |
+| **Embedded Systems** | Embedded C, Operating Systems, Computer Networks |
 
 
 ---
