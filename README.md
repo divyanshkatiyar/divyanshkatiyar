@@ -24,12 +24,12 @@
 ---
 ### 📌 Featured Projects
 
-| Project | About | Type | Live Demo |
+| Project | About | Type | Demo |
 |:--------|:----|:----|:----|
-| **[CalcuPress](https://github.com/divyanshkatiyar/Calcupress)** | Cutting-edge Engineering & Scientific Computing Workspace | PWA | **[Live Demo](https://divyanshkatiyar.github.io/Calcupress/)** |
-| **[ERP APP](https://github.com/divyanshkatiyar/web-app-dev)** | AI-assisted CRUD based ERP System | Full-Stack | **[Live Demo](https://divyanshkatiyar.github.io/web-app-dev/)** |
 | **[CP-AI](https://github.com/divyanshkatiyar/CalcuPress-AI-evolution-archive)** | Local, offline-first, Gen-AI built from scratch in pure NumPy | Gen-AI | **[Click](https://divyanshkatiyar.github.io/CalcuPress-AI-evolution-archive/)** |
+| **[CalcuPress](https://github.com/divyanshkatiyar/Calcupress)** | Cutting-edge Engineering & Scientific Computing Workspace | PWA | **[Click](https://divyanshkatiyar.github.io/Calcupress/)** |
 | **[VLSI DV](https://github.com/divyanshkatiyar/digital-logic-and-vlsi)** | Development workspace for Synthesizable RTL Design & Verification | Digital Design | Verilog |
+| **[ERP APP](https://github.com/divyanshkatiyar/web-app-dev)** | AI-assisted CRUD based ERP System | Full-Stack | **[Click](https://divyanshkatiyar.github.io/web-app-dev/)** |
 
 > *All software projects are built with responsive **Material 3 (Material You)** design principles.*
 
