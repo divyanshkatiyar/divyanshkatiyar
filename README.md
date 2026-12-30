@@ -24,7 +24,7 @@
 ---
 ### 📌 Featured Projects
 
-| Project | About | Type | Demo |
+| Project | About | Type | Live Demo |
 |:--------|:----|:----|:----|
 | **[CalcuPress](https://github.com/divyanshkatiyar/Calcupress)** | Cutting-edge Engineering & Scientific Computing Workspace | PWA | **[Live Demo](https://divyanshkatiyar.github.io/Calcupress/)** |
 | **[ERP APP](https://github.com/divyanshkatiyar/web-app-dev)** | AI-assisted CRUD based ERP System | Full-Stack | **[Live Demo](https://divyanshkatiyar.github.io/web-app-dev/)** |
